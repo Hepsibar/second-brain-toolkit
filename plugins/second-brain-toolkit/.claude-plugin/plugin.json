@@ -1,0 +1,9 @@
+{
+  "name": "second-brain-toolkit",
+  "version": "0.1.0",
+  "description": "세컨드 브레인 위키 운영(ingest/lint/query)과 AI-readiness 레포 감사를 한데 묶은 팀 플러그인.",
+  "author": {
+    "name": "hepsibar"
+  },
+  "keywords": ["second-brain", "obsidian", "wiki", "ai-readiness", "audit"]
+}

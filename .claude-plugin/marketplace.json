@@ -1,0 +1,17 @@
+{
+  "name": "second-brain-toolkit",
+  "owner": {
+    "name": "hepsibar"
+  },
+  "metadata": {
+    "description": "세컨드 브레인 + AI-readiness 도구 모음 팀 마켓플레이스."
+  },
+  "plugins": [
+    {
+      "name": "second-brain-toolkit",
+      "source": "./plugins/second-brain-toolkit",
+      "description": "세컨드 브레인 위키 운영(ingest/lint/query)과 AI-readiness 레포 감사를 한데 묶은 팀 플러그인.",
+      "version": "0.1.0"
+    }
+  ]
+}
